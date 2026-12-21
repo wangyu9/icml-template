@@ -1,0 +1,32 @@
+paper.pdf
+paper-icml.pdf
+example_paper.pdf
+
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.blg
+*.brf
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*-blx.bib
+*.bcf
+comment.cut
+*.cut
+
+# Editor / OS
+.DS_Store
+*~
+*.swp
+.vscode/
